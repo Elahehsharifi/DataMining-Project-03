@@ -1,0 +1,9 @@
+Model,Accuracy,Macro-F1,Macro-Recall,Weighted-F1,CV Macro-F1,Recall Dirtiness,Recall Stains,Recall Pastry
+Decision Tree,0.725,0.718,0.687,0.725,0.75,0.545,0.857,0.344
+KNN,0.746,0.736,0.754,0.741,0.759,0.818,0.857,0.375
+Random Forest,0.794,0.8,0.779,0.794,0.791,0.818,0.857,0.5
+Decision Tree + SMOTE,0.715,0.739,0.758,0.717,0.726,0.818,0.857,0.562
+KNN + SMOTE,0.753,0.763,0.79,0.754,0.753,0.909,0.857,0.562
+Random Forest + SMOTE,0.787,0.808,0.812,0.79,0.803,0.909,0.857,0.656
+Decision Tree + class weight,0.681,0.706,0.708,0.685,0.733,0.727,0.714,0.562
+Random Forest + class weight,0.776,0.821,0.825,0.781,0.797,0.909,0.857,0.781

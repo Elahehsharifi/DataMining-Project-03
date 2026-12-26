@@ -1,0 +1,8 @@
+,Decision Tree,KNN,Random Forest + SMOTE,test support
+Bumps,0.679,0.671,0.727,81
+Dirtiness,0.571,0.72,0.909,11
+K_Scratch,0.83,0.968,0.947,78
+Other_Faults,0.708,0.692,0.74,135
+Pastry,0.44,0.444,0.583,32
+Stains,0.923,0.828,0.857,14
+Z_Scratch,0.877,0.829,0.892,38

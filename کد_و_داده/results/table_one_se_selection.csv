@@ -1,0 +1,9 @@
+Model,Highest-score params,Highest CV F1,SE,Threshold,Selected params (1-SE),Selected CV F1,Selected train F1
+Decision Tree,"{'criterion': 'entropy', 'max_depth': 15, 'min_samples_leaf': 1}",0.757,0.008,0.749,"{'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 1}",0.75,0.825
+KNN,"{'n_neighbors': 1, 'p': 1, 'weights': 'uniform'}",0.761,0.008,0.753,"{'n_neighbors': 9, 'p': 1, 'weights': 'distance'}",0.759,1.0
+Random Forest,"{'max_depth': 20, 'max_features': 0.5, 'min_samples_leaf': 1}",0.798,0.007,0.791,"{'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.791,1.0
+Decision Tree + SMOTE,"{'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 1}",0.742,0.016,0.726,"{'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 5}",0.726,0.873
+KNN + SMOTE,"{'n_neighbors': 1, 'p': 1, 'weights': 'uniform'}",0.753,0.008,0.744,"{'n_neighbors': 1, 'p': 1, 'weights': 'uniform'}",0.753,1.0
+Random Forest + SMOTE,"{'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.803,0.008,0.796,"{'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.803,1.0
+Decision Tree + class weight,"{'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 1}",0.733,0.013,0.72,"{'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 1}",0.733,0.894
+Random Forest + class weight,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.797,0.007,0.79,"{'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.797,0.986

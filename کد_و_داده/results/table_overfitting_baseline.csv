@@ -1,0 +1,4 @@
+Model,Train Macro-F1,CV Macro-F1,Test Macro-F1,Train - Test gap
+Decision Tree,0.811,0.75,0.718,0.093
+KNN,1.0,0.759,0.736,0.264
+Random Forest,1.0,0.791,0.8,0.2

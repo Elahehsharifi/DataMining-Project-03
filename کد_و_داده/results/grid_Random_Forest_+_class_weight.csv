@@ -1,0 +1,19 @@
+params,mean_train_score,mean_test_score,std_test_score
+"{'clf__max_depth': None, 'clf__max_features': 'sqrt', 'clf__min_samples_leaf': 1}",0.9864082130228624,0.797269004574716,0.01663506553350777
+"{'clf__max_depth': 20, 'clf__max_features': 'sqrt', 'clf__min_samples_leaf': 1}",0.986410375310737,0.7970613840229739,0.016742154742082793
+"{'clf__max_depth': None, 'clf__max_features': 0.5, 'clf__min_samples_leaf': 1}",0.9821869244350694,0.7884011996906455,0.015657712902647
+"{'clf__max_depth': 20, 'clf__max_features': 0.5, 'clf__min_samples_leaf': 1}",0.982004819049503,0.7882599792313802,0.014822623759782536
+"{'clf__max_depth': None, 'clf__max_features': 'sqrt', 'clf__min_samples_leaf': 2}",0.9467990539833016,0.783592156913325,0.01695411195742747
+"{'clf__max_depth': 20, 'clf__max_features': 'sqrt', 'clf__min_samples_leaf': 2}",0.9462046986527815,0.7835653482943257,0.0163998908038529
+"{'clf__max_depth': 10, 'clf__max_features': 'sqrt', 'clf__min_samples_leaf': 1}",0.9339364133325961,0.7828336997674975,0.013622799283471045
+"{'clf__max_depth': 10, 'clf__max_features': 0.5, 'clf__min_samples_leaf': 1}",0.9307138284008605,0.7790492416335673,0.013291329166311467
+"{'clf__max_depth': 10, 'clf__max_features': 'sqrt', 'clf__min_samples_leaf': 2}",0.9102565555807207,0.7783753665353819,0.010514114155210618
+"{'clf__max_depth': None, 'clf__max_features': 0.5, 'clf__min_samples_leaf': 2}",0.94753795388459,0.7782468922495283,0.01332501086569511
+"{'clf__max_depth': 20, 'clf__max_features': 0.5, 'clf__min_samples_leaf': 2}",0.9474499375373288,0.7779247311186265,0.012781598856618611
+"{'clf__max_depth': 20, 'clf__max_features': 'sqrt', 'clf__min_samples_leaf': 4}",0.8855133231381155,0.7707396538994307,0.01349148645235574
+"{'clf__max_depth': None, 'clf__max_features': 'sqrt', 'clf__min_samples_leaf': 4}",0.8855133231381155,0.7707396538994307,0.01349148645235574
+"{'clf__max_depth': 10, 'clf__max_features': 0.5, 'clf__min_samples_leaf': 2}",0.9087285852743892,0.7673806454076191,0.008762502927008472
+"{'clf__max_depth': 10, 'clf__max_features': 'sqrt', 'clf__min_samples_leaf': 4}",0.8645632029148542,0.7644262401275974,0.01971213953502761
+"{'clf__max_depth': None, 'clf__max_features': 0.5, 'clf__min_samples_leaf': 4}",0.8888702924865056,0.7636742330718913,0.011704513758448809
+"{'clf__max_depth': 20, 'clf__max_features': 0.5, 'clf__min_samples_leaf': 4}",0.8888702924865056,0.7636742330718913,0.011704513758448809
+"{'clf__max_depth': 10, 'clf__max_features': 0.5, 'clf__min_samples_leaf': 4}",0.8680559443945922,0.7612771554692153,0.01110493432165938

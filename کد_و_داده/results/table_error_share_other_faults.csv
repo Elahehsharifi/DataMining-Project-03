@@ -1,0 +1,4 @@
+Model,Test errors,Errors involving Other_Faults,Share
+Decision Tree,107,89,0.832
+KNN,99,82,0.828
+Random Forest + SMOTE,83,69,0.831

@@ -1,0 +1,27 @@
+,RF impurity rank,DT impurity rank,RF permutation rank,KNN permutation rank
+Length_of_Conveyer,1,2,1,1
+LogOfAreas,2,3,22,23
+Pixels_Areas,3,21,16,23
+Steel_Plate_Thickness,4,4,3,3
+Sum_of_Luminosity,5,24,18,20
+Log_X_Index,6,1,15,10
+Minimum_of_Luminosity,7,12,24,14
+Outside_X_Index,8,20,8,13
+Orientation_Index,8,6,23,15
+Square_Index,10,11,7,9
+SteelType_A300,11,5,2,2
+X_Minimum,12,9,17,7
+X_Maximum,13,17,5,8
+Edges_Index,14,15,10,12
+Y_Minimum,15,13,11,5
+Y_Maximum,16,7,13,5
+SigmoidOfAreas,17,24,19,16
+Luminosity_Index,18,8,20,11
+Edges_Y_Index,19,10,4,18
+Log_Y_Index,20,22,21,25
+Y_Perimeter,21,16,26,21
+X_Perimeter,22,18,14,17
+Maximum_of_Luminosity,23,14,6,22
+Edges_X_Index,24,19,25,26
+Empty_Index,25,24,9,4
+Outside_Global_Index,26,24,12,18

@@ -1,0 +1,9 @@
+,Recall Dirtiness,Recall Stains,Recall Pastry
+Decision Tree,0.545,0.857,0.344
+KNN,0.818,0.857,0.375
+Random Forest,0.818,0.857,0.5
+Decision Tree + SMOTE,0.818,0.857,0.562
+KNN + SMOTE,0.909,0.857,0.562
+Random Forest + SMOTE,0.909,0.857,0.656
+Decision Tree + class weight,0.727,0.714,0.562
+Random Forest + class weight,0.909,0.857,0.781

@@ -1,0 +1,27 @@
+,Decision Tree,Random Forest
+Length_of_Conveyer,0.1233,0.0812
+LogOfAreas,0.1056,0.0686
+Pixels_Areas,0.0048,0.0539
+Steel_Plate_Thickness,0.0994,0.0494
+Sum_of_Luminosity,0.0,0.0478
+Log_X_Index,0.2716,0.0471
+Minimum_of_Luminosity,0.0225,0.0452
+Outside_X_Index,0.0056,0.0422
+Orientation_Index,0.0573,0.0422
+Square_Index,0.0226,0.0417
+SteelType_A300,0.0845,0.0416
+X_Minimum,0.0259,0.0387
+X_Maximum,0.0082,0.0381
+Edges_Index,0.0098,0.0377
+Y_Minimum,0.0187,0.0367
+Y_Maximum,0.0418,0.0355
+SigmoidOfAreas,0.0,0.0324
+Luminosity_Index,0.0362,0.0306
+Edges_Y_Index,0.0239,0.0291
+Log_Y_Index,0.0013,0.0276
+Y_Perimeter,0.009,0.0271
+X_Perimeter,0.0061,0.0265
+Maximum_of_Luminosity,0.0162,0.0257
+Edges_X_Index,0.0058,0.0235
+Empty_Index,0.0,0.0232
+Outside_Global_Index,0.0,0.0065

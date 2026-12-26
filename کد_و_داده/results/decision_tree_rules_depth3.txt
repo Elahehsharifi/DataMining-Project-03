@@ -1,0 +1,43 @@
+|--- Log_X_Index <= 2.04
+|   |--- LogOfAreas <= 1.45
+|   |   |--- Steel_Plate_Thickness <= 75.00
+|   |   |   |--- Pixels_Areas <= 4.00
+|   |   |   |   |--- class: K_Scratch
+|   |   |   |--- Pixels_Areas >  4.00
+|   |   |   |   |--- class: Stains
+|   |   |--- Steel_Plate_Thickness >  75.00
+|   |   |   |--- Y_Maximum <= 399818.50
+|   |   |   |   |--- class: Other_Faults
+|   |   |   |--- Y_Maximum >  399818.50
+|   |   |   |   |--- class: Bumps
+|   |--- LogOfAreas >  1.45
+|   |   |--- SteelType_A300 <= 0.50
+|   |   |   |--- Orientation_Index <= 0.47
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- Orientation_Index >  0.47
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |--- SteelType_A300 >  0.50
+|   |   |   |--- Length_of_Conveyer <= 1359.00
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- Length_of_Conveyer >  1359.00
+|   |   |   |   |--- truncated branch of depth 4
+|--- Log_X_Index >  2.04
+|   |--- X_Minimum <= 324.00
+|   |   |--- Edges_Y_Index <= 0.26
+|   |   |   |--- Log_Y_Index <= 1.75
+|   |   |   |   |--- class: Other_Faults
+|   |   |   |--- Log_Y_Index >  1.75
+|   |   |   |   |--- class: Bumps
+|   |   |--- Edges_Y_Index >  0.26
+|   |   |   |--- Edges_X_Index <= 0.19
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- Edges_X_Index >  0.19
+|   |   |   |   |--- truncated branch of depth 3
+|   |--- X_Minimum >  324.00
+|   |   |--- Outside_X_Index <= 0.37
+|   |   |   |--- class: Other_Faults
+|   |   |--- Outside_X_Index >  0.37
+|   |   |   |--- Orientation_Index <= -0.94
+|   |   |   |   |--- class: Other_Faults
+|   |   |   |--- Orientation_Index >  -0.94
+|   |   |   |   |--- class: Bumps

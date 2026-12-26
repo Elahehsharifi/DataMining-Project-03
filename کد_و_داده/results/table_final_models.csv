@@ -1,0 +1,4 @@
+Model,Accuracy,Macro-Precision,Macro-Recall,Macro-F1,Weighted-Precision,Weighted-Recall,Weighted-F1,Macro-AUC (OvR),CV Macro-F1
+Decision Tree,0.725,0.771,0.687,0.718,0.746,0.725,0.725,0.909,0.75
+KNN,0.746,0.727,0.754,0.736,0.742,0.746,0.741,0.936,0.759
+Random Forest + SMOTE,0.787,0.807,0.812,0.808,0.795,0.787,0.79,0.96,0.803
